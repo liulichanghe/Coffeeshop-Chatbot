@@ -1,0 +1,12 @@
+# Temp working files
+Temp/
+*.tmp
+~$*.xlsx
+
+# Backups and exports
+backups/
+*.tgz
+
+# OS noise
+Thumbs.db
+.DS_Store
