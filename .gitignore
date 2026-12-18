@@ -10,3 +10,8 @@ backups/
 # OS noise
 Thumbs.db
 .DS_Store
+
+# Agent skill shortcuts (Windows junctions / symlinks)
+.agents/
+.claude/
+.codex/
